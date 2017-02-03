@@ -22,7 +22,7 @@
 
     * Where to put these?
 
-    * Link to ["Your Project Isn't Done Yet"][https://dev.to/codemouse92/your-project-isnt-done-yet] for more info?
+    * Link to ["Your Project Isn't Done Yet"](https://dev.to/codemouse92/your-project-isnt-done-yet) for more info?
 
   * Setting up for TDD (big part of the article).
 
