@@ -87,3 +87,4 @@
 * Jason: I'd like to avoid the phrase "best practice" when possible. I believe strongly in "good practice", but "best" suggests sole, all-purpose superiority, which really dosen't exist in coding, IME. :stuck_out_tongue: 
 
    Will: 100% concur.  I'm so far from the pypa party line on some things (especially virtualenv) but I realise that some of my practices are working around issues that don't really exist anymore and/or don't work outside my specific use case.  I will avoid discussing those things, as I suspect it's more valuable to work on python packaging than it is to complain about it.
+
