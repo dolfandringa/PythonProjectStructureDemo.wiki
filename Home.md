@@ -74,6 +74,8 @@
 
  Will: You might want to release several packages out of one repo that you test as a whole, for example, a client/server with some common network code.  If you notice a bug when running the client, you're not going to want to re-install the server and networking code (into your virtualenv) every time you make a change there before testing the client.  In fact, you're probably not even going to commit a lot of those experiments.  In that case, you'll either set PYTHONPATH (as I currently do...), or set up your project in a layout where this will work naturally.  The consequence of the second part is you have to be a bit smarter with your setup.py.  Anyway, we might get away with a footnote, or a follow-up article.
 
+  Jason: I think you just hit the nail on the head, Will. "Follow up article" may be our best bet on a *couple* of points. Perhaps we should approach this as a multi-part article.
+
 * **Scripts/entrypoints?**  
 
   Dolf: I would include it as it is an often needed part in the setup.py for db setup/interaction, startup/shutdown, etc. And I am kind of messy with this at the moment so it would benefit me too if we write it down the way it shóuld be done, and then I start practising what we preach :)
